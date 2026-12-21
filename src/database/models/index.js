@@ -1,0 +1,5 @@
+export {userModel} from "./user.model.js"
+export {postModel} from "./post.model.js"
+export {commentModel} from "./comment.model.js"
+export {followModel} from "./follow.model.js"
+export {likeModel} from "./like.model.js"

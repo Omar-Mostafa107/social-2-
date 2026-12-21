@@ -1,0 +1,5 @@
+export { default as userRepo} from "./user.repo.js"
+export { default as postRepo} from "./post.repo.js"
+export { default as commentRepo} from "./comment.repo.js"
+export { default as followRepo} from "./follow.repo.js"
+export { default as likeRepo} from "./like.repo.js"
